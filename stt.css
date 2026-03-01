@@ -45,3 +45,9 @@ body {
     border-radius: 6px;
     cursor: pointer;
 }
+.correct{
+    color:rgb(0, 194, 0);
+}
+.incorrect{
+    color: red;
+}
